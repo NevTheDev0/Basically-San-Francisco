@@ -19,16 +19,16 @@ The goal is to see what would happen if you gave everything to AI, which is pret
 - Will agents learn from their mistakes, or just keep doing them?
 
 ## Phase 1 — Simulation Engine
-Agent creation ✅
-World state management ✅
-Weekly simulation rounds ✅
-Income and expenses ✅
-Transaction validation ✅
-Transaction history ✅
-Startups and products ⚠️
-Marketplace ⚠️
-Product development ⚠️
-Investment mechanics ⚠️
+Agent creation ✅\
+World state management ✅\
+Weekly simulation rounds ✅\
+Income and expenses ✅\
+Transaction validation ✅\
+Transaction history ✅\
+Startups and products ⚠️\
+Marketplace ⚠️\
+Product development ⚠️\
+Investment mechanics ⚠️\
 Startup failure ⚠️
 
 
